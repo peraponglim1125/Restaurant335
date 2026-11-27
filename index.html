@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ร้านเรา — อร่อยจัดเต็มทุกจาน</title>
+<meta name="description" content="ร้านเรา — ข้าวจานเด็ด ผัดมาม่า ของทอดกรอบ ปรุงสดทุกออเดอร์ ดูเมนูและหมุนดูอาหารแบบ 360°">
+<meta name="theme-color" content="#c1121f">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="th_TH">
+<meta property="og:title" content="ร้านเรา — อร่อยจัดเต็มทุกจาน">
+<meta property="og:description" content="ข้าวจานเด็ด ผัดมาม่า ของทอดกรอบ ปรุงสดทุกออเดอร์">
+<meta property="og:image" content="/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600;700&family=Prompt:wght@400;500;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header id="nav">
+  <div class="nav-in">
+    <a class="logo" href="#top"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#c1121f"/><path d="M10 22h20a10 10 0 0 1-20 0z" fill="#fff4df"/><path d="M13 18c0-5 3-8 7-8s7 3 7 8" fill="none" stroke="#ffc233" stroke-width="3" stroke-linecap="round"/></svg>ร้านเรา</a>
+    <nav id="navLinks"><a href="#top">หน้าแรก</a><a href="#why">ทำไมต้องเรา</a><a href="#popular">เมนูยอดนิยม</a><a href="#menu">เมนูทั้งหมด</a><a href="#contact">ติดต่อ</a></nav>
+    <span class="open-badge" hidden></span>
+    <a class="btn" href="#menu">ดูเมนู</a>
+    <button id="burger" aria-label="เมนู" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <svg class="doodle d1" viewBox="0 0 90 100" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"><path d="M45 96C42 70 20 52 8 30 30 30 44 40 45 56 46 40 60 30 82 30 70 52 48 70 45 96z"/><path d="M45 96V40M45 66L28 50M45 66l17-16"/></svg>
+  <svg class="doodle d2" viewBox="0 0 80 80" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"><circle cx="40" cy="40" r="32"/><circle cx="40" cy="40" r="22" stroke-dasharray="3 5"/><path d="M26 34l8 4M48 30l6 7M34 52l9-3M50 50l4 6"/></svg>
+
+  <div class="hero-top">
+    <h1>อร่อยจัดเต็ม<br><span>ทุกจานทุกคำ</span></h1>
+  </div>
+
+  <svg class="bigwave" viewBox="0 0 1440 560" preserveAspectRatio="none"><path fill="#fff4df" d="M0 190C170 150 300 250 520 350S900 410 1120 330 1360 270 1440 290V560H0z"/></svg>
+
+  <div class="stage" id="heroStage">
+    <div class="side l" data-depth="26"><div class="ring"><div class="art" data-art="mama"></div></div></div>
+    <div class="side r" data-depth="26"><div class="board"><div class="art" data-art="fried-chicken"></div></div></div>
+
+    <i class="fry" data-depth="50" style="left:74%;top:15%;--r:28deg;--d:.2s"></i>
+    <i class="fry" data-depth="64" style="left:80%;top:23%;--r:-12deg;--d:1.1s"></i>
+    <i class="fry" data-depth="40" style="left:88%;top:44%;--r:-35deg;--d:2.2s"></i>
+    <i class="crumb" data-depth="30" style="left:68%;top:60%;--c:18px;--d:.9s"></i>
+    <i class="crumb" data-depth="60" style="left:18%;top:72%;--c:9px;--d:.1s"></i>
+    <svg class="chili" data-depth="40" style="left:91%;top:6%" width="58" height="58" viewBox="0 0 64 64"><path d="M52 10C30 8 12 24 12 44c0 6 4 10 10 10 20 0 30-20 30-44z" fill="#2f9e44"/><path d="M20 46C28 34 38 24 48 16" stroke="#fff4df" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+
+    <div class="hdish"><div id="heroImg" class="hero-art"></div><span class="shadow"></span></div>
+  </div>
+
+  <div class="hero-bottom">
+    <div class="plate-label"><b id="heroName"></b><small id="heroEn"></small></div>
+    <div id="heroDots"></div>
+    <div class="hero-cta"><a class="btn" href="#menu">ดูเมนูทั้งหมด</a><a class="btn outline" href="#popular">เมนูยอดนิยม</a><button class="btn spin" id="heroSpin" type="button">หมุนดู 360° ↻</button></div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="floaters" aria-hidden="true">
+  <svg class="fl f1" viewBox="0 0 64 64"><path d="M10 54C14 30 34 10 54 8c-2 22-18 42-44 46z"/><path d="M14 50C24 34 36 22 50 12"/></svg>
+  <svg class="fl f2" viewBox="0 0 64 64"><path d="M52 10C30 8 12 24 12 44c0 6 4 10 10 10 20 0 30-20 30-44z"/><path d="M20 46C28 34 38 24 48 16"/></svg>
+  <svg class="fl f3" viewBox="0 0 64 64"><circle cx="32" cy="32" r="24"/><circle cx="32" cy="32" r="9"/></svg>
+  <svg class="fl f4" viewBox="0 0 64 64"><path d="M32 6l5 17 17 5-17 5-5 17-5-17-17-5 17-5z"/></svg>
+</div>
+  <div class="wrap">
+    <span class="pill">WHY CHOOSE US</span>
+    <h2>ทำไมต้องร้านเรา</h2>
+    <p class="sub">เราตั้งใจทำทุกจานให้อร่อยเหมือนทำให้คนที่บ้านกิน วัตถุดิบสด ปรุงใหม่ ไฟแรง กลิ่นหอมถึงใจ</p>
+    <div class="features" id="features"></div>
+  </div>
+</section>
+
+<section class="pop" id="popular">
+  <button class="pop-nav" id="popPrev" aria-label="ก่อนหน้า">‹</button>
+  <button class="pop-nav" id="popNext" aria-label="ถัดไป">›</button>
+  <div class="pop-track" id="popTrack"></div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="mq-row"><span>POPULAR DISHES</span><i></i><span>FRESH &amp; HOT</span><i></i><span>POPULAR DISHES</span><i></i><span>FRESH &amp; HOT</span><i></i><span>POPULAR DISHES</span><i></i><span>FRESH &amp; HOT</span><i></i><span>POPULAR DISHES</span><i></i><span>FRESH &amp; HOT</span><i></i></div>
+  <div class="mq-row solid"><span>อร่อยจัดเต็ม</span><i></i><span>ปรุงสดทุกจาน</span><i></i><span>อร่อยจัดเต็ม</span><i></i><span>ปรุงสดทุกจาน</span><i></i><span>อร่อยจัดเต็ม</span><i></i><span>ปรุงสดทุกจาน</span><i></i><span>อร่อยจัดเต็ม</span><i></i><span>ปรุงสดทุกจาน</span><i></i></div>
+</div>
+
+<section class="flavor">
+  <div class="floaters alt" aria-hidden="true">
+  <svg class="fl f1" viewBox="0 0 64 64"><path d="M10 54C14 30 34 10 54 8c-2 22-18 42-44 46z"/><path d="M14 50C24 34 36 22 50 12"/></svg>
+  <svg class="fl f2" viewBox="0 0 64 64"><path d="M52 10C30 8 12 24 12 44c0 6 4 10 10 10 20 0 30-20 30-44z"/><path d="M20 46C28 34 38 24 48 16"/></svg>
+  <svg class="fl f3" viewBox="0 0 64 64"><circle cx="32" cy="32" r="24"/><circle cx="32" cy="32" r="9"/></svg>
+  <svg class="fl f4" viewBox="0 0 64 64"><path d="M32 6l5 17 17 5-17 5-5 17-5-17-17-5 17-5z"/></svg>
+</div>
+  <div class="wrap flavor-grid">
+    <div class="collage reveal">
+      <div class="frame a"><div class="art" data-art="omelet-rice"></div></div>
+      <div class="frame b"><div class="art" data-art="mama"></div></div>
+      <div class="stamp"><span>ปรุงสด<br>ทุกจาน</span></div>
+    </div>
+    <div class="reveal">
+      <span class="pill">OUR FLAVORS</span>
+      <h2 style="margin-top:14px">โลกแห่งรสชาติ<br>ในจานเดียว</h2>
+      <p>ตั้งแต่ข้าวไข่เจียวหมูสับฟูๆ ข้าวกะเพราหอมฉุน ไปจนถึงของทอดกรอบๆ เลือกได้ตามใจ เพิ่มไข่ เพิ่มข้าว ได้ในแบบของคุณ</p>
+      <ul class="ticks"><li>วัตถุดิบสดใหม่</li><li>ปรุงตามออเดอร์</li><li>ท็อปปิ้งเพิ่มได้</li><li>ทานเล่นกรอบอร่อย</li></ul>
+      <a class="btn" href="#menu">เลือกเมนูเลย</a>
+    </div>
+  </div>
+</section>
+
+<section class="build" id="build" aria-label="ส่วนประกอบของจาน">
+  <div class="build-track">
+    <div class="build-sticky">
+      <div class="build-head">
+        <p class="build-kicker">ดูให้เห็นกันทุกชั้น</p>
+        <h2>ในจานเดียว<br><em>มีอะไรบ้าง?</em></h2>
+      </div>
+      <div class="build-stage" id="buildStage" aria-hidden="true"><div class="build-rig" id="buildRig"></div></div>
+      <div class="build-cap" aria-live="polite"><span class="build-idx" id="buildIdx"></span><b id="buildName"></b><span id="buildNote"></span></div>
+      <ol class="build-steps" id="buildSteps"></ol>
+      <div class="build-chips" id="buildChips" role="tablist" aria-label="เลือกเมนู"></div>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <svg class="wv wv-t" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V36C1240 86 1040 6 800 40S320 84 0 26Z"/></svg>
+  <div class="wrap">
+    <h2 class="reveal">เมนู<em>ทั้งหมด</em>ของเรา</h2>
+    <div class="tabs" id="menuTabs" role="tablist"><i class="tab-ind" aria-hidden="true"></i></div>
+    <div class="filters" id="menuFilters" role="group" aria-label="กรองเมนู"></div>
+    <div class="menu-grid" id="menuGrid"></div>
+  </div>
+  <svg class="wv wv-b" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90H1440V52C1200 10 1000 80 760 44S260 6 0 60Z"/></svg>
+</section>
+
+<section class="reviews" id="reviews" hidden aria-label="รีวิวจากลูกค้า">
+  <div class="wrap"><h2>ลูกค้าพูดถึงเรา</h2><div class="rev-grid" id="revGrid"></div></div>
+</section>
+
+<section class="cta" id="cta">
+  <div class="wrap reveal">
+    <h2>หิวแล้วใช่ไหม? แวะมาหาเรา</h2>
+    <p>ปรุงสดใหม่ทุกจาน ร้อนๆ ถึงมือคุณ</p>
+    <span class="open-badge" hidden></span>
+    <div class="cta-actions" id="contactActions"></div>
+    <div class="map" id="shopMap"></div>
+    <a class="btn ghost" href="#menu">ดูเมนูอีกครั้ง</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot" id="contact">
+  <svg class="wv wv-t" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V40C1180 90 980 10 720 44S240 80 0 30Z"/></svg>
+  <div class="foot-big" aria-hidden="true">อิ่มอร่อยทุกวัน</div>
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="logo" href="#top"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#fff4df"/><path d="M10 22h20a10 10 0 0 1-20 0z" fill="#c1121f"/><path d="M13 18c0-5 3-8 7-8s7 3 7 8" fill="none" stroke="#ffc233" stroke-width="3" stroke-linecap="round"/></svg>ร้านเรา</a>
+      <p>ข้าวจานเด็ด ผัดมาม่า และของทานเล่นกรอบๆ ปรุงสดใหม่ทุกออเดอร์</p>
+    </div>
+    <div>
+      <h4>ติดต่อเรา</h4>
+      <ul id="footInfo"></ul>
+    </div>
+    <div>
+      <h4>เวลาเปิด-ปิด</h4>
+      <ul id="footHours"></ul>
+    </div>
+    <div>
+      <h4>ติดตามเรา</h4>
+      <div class="socials" id="socials"></div>
+    </div>
+  </div>
+  <p class="foot-copy">© ร้านเรา — ภาพประกอบเป็นไอคอนการ์ตูน</p>
+</footer>
+
+<button class="totop" id="toTop" aria-label="กลับขึ้นด้านบน">&#8593;</button>
+
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
